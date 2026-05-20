@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋, I'm Umar Habib
 
-<!--
-**umerhabib874/umerhabib874** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Mobile App & Web Developer
 
-Here are some ideas to get you started:
+I’m passionate about building modern, responsive, and user-friendly mobile and web applications. I enjoy turning ideas into real products using Flutter, Firebase, APIs, and modern development tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 📱 Flutter Mobile App Developer
+- 🌐 Web Developer
+- 🔥 Firebase & API Integration
+- 🎨 Clean UI/UX Design
+- ⚡ Focused on Performance & Scalability
+- 📚 Always Learning New Technologies
+
+---
+
+## 🛠️ Skills
+
+- Flutter
+- Dart
+- Firebase
+- REST APIs
+- React Native
+- JavaScript
+- Android Development
+- iOS Development
+- Git & GitHub
+- UI/UX Design
+- Responsive Web Design
+
+---
+
+## 📂 Projects
+
+### 📌 Legal Diary App
+A smart legal management application for managing cases, clients, reminders, and legal documents.
+
+### 📌 Moodly App
+A modern UI-based mobile application focused on user experience and responsive design.
+
+### 📌 TrackerCar App
+A vehicle tracking and monitoring application with location and management features.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/umerhabib874
+- LinkedIn: [https://linkedin.com/](https://www.linkedin.com/in/umer-habib-47406b383?
+- Fiverr: [https://www.fiverr.com/](https://www.fiverr.com/s/m58399Z)
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy building mobile apps that solve real-world problems and continuously improving my development skills every day.
